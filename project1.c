@@ -63,7 +63,7 @@ x=0;
         printf("%d\n",num);
         x=x+(mod*(pow(10,c2)));
         printf("%d\n",x);
-        c2++;
+        
 
 
     }
