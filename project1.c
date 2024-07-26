@@ -9,6 +9,7 @@ int main(){
     scanf("%d",&num1);
     printf("Enter the base to which the number will be converted\n");
     scanf("%d",&base2);
+    
 
 //STEP 1 - Counting the number of digits
     c1=0;
@@ -63,11 +64,12 @@ x=0;
         printf("%d\n",num);
         x=x+(mod*(pow(10,c2)));
         printf("%d\n",x);
-        
+        c2++;
 
 
     }
 printf("The converted number is %d\n",x);
+/**/
 
 return 0;
 }
