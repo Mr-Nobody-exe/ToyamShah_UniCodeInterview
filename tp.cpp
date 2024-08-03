@@ -24,7 +24,7 @@ int main(){
         cout<<name<<" has achieved 1st class scoring\n"<<input<<" marks";
     }
     if(input>=75 && input<=100){
-        cout<<name<<"has passed with Distinction scoring\n"<<input<<" marks";
+        cout<<name<<" has passed with Distinction scoring\n"<<input<<" marks";
     }
 
     return 0;

@@ -3,8 +3,14 @@
 int main(){
     int base1,base2,num1,num2,num,c1,c2,mod,x;
     
-    printf("Enter the base in which the number will be entered\n");
+    printf("Enter the base(less than 10 due to input reasons) in which the number will be entered\n");
     scanf("%d",&base1);
+    while(base1>10){
+        printf("The base is greater than 10\n");
+        printf("Renter the base(less than 10 due to input reasons) in which the number will be entered\n");
+        scanf("%d",&base1);
+
+    }
     printf("Enter the number\n");
     scanf("%d",&num1);
     printf("Enter the base to which the number will be converted\n");
